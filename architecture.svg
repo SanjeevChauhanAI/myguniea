@@ -1,0 +1,26 @@
+<svg width="600" height="350" xmlns="http://www.w3.org/2000/svg">
+  <rect x="40" y="30" width="140" height="50" fill="#e3f2fd" stroke="#1976d2" rx="10"/>
+  <text x="110" y="60" font-size="16" text-anchor="middle" fill="#1976d2">User Browser</text>
+  <line x1="110" y1="80" x2="110" y2="110" stroke="#1976d2" stroke-width="2" marker-end="url(#arrow)"/>
+  
+  <rect x="40" y="110" width="140" height="50" fill="#fff3e0" stroke="#f57c00" rx="10"/>
+  <text x="110" y="140" font-size="16" text-anchor="middle" fill="#f57c00">Cloudflare DNS & Proxy</text>
+  <line x1="110" y1="160" x2="110" y2="190" stroke="#f57c00" stroke-width="2" marker-end="url(#arrow)"/>
+  
+  <rect x="40" y="190" width="140" height="50" fill="#e8f5e9" stroke="#388e3c" rx="10"/>
+  <text x="110" y="220" font-size="16" text-anchor="middle" fill="#388e3c">Cloudflare Tunnel</text>
+  <line x1="110" y1="240" x2="110" y2="270" stroke="#388e3c" stroke-width="2" marker-end="url(#arrow)"/>
+  
+  <rect x="40" y="270" width="140" height="50" fill="#fce4ec" stroke="#c2185b" rx="10"/>
+  <text x="110" y="300" font-size="16" text-anchor="middle" fill="#c2185b">http-server (laptop)</text>
+  <line x1="180" y1="295" x2="350" y2="295" stroke="#c2185b" stroke-width="2" marker-end="url(#arrow)"/>
+  
+  <rect x="350" y="270" width="180" height="50" fill="#fffde7" stroke="#fbc02d" rx="10"/>
+  <text x="440" y="300" font-size="16" text-anchor="middle" fill="#fbc02d">Vite App (dist/ static files)</text>
+  
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 L3,5 z" fill="#333"/>
+    </marker>
+  </defs>
+</svg>
