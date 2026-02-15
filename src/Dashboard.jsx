@@ -50,9 +50,17 @@ export default function Dashboard() {
 
   return (
     <div className="dashboard">
-      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '1em', justifyContent: 'center', marginBottom: '1.5em' }}>
-        <img src="/guinea4.jpeg" alt="Guinea pig dashboard" style={{ width: 160, borderRadius: 12 }} />
-        <img src="/guinea6.jpeg" alt="Guinea pig care" style={{ width: 160, borderRadius: 12 }} />
+      <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '1.2em', marginBottom: '1.5em' }}>
+        <div style={{ display: 'flex', gap: '1em', alignItems: 'flex-end' }}>
+          <div style={{ textAlign: 'center' }}>
+            <img src="/guinea4.jpeg" alt="Guinea pig dashboard" style={{ width: 140, borderRadius: 12, boxShadow: '0 2px 8px #ccc' }} />
+            <div style={{ fontSize: '0.95em', color: '#7a5c2c' }}>Healthy & happy</div>
+          </div>
+          <div style={{ textAlign: 'center' }}>
+            <img src="/guinea6.jpeg" alt="Guinea pig care" style={{ width: 180, borderRadius: 12, boxShadow: '0 2px 8px #ccc' }} />
+            <div style={{ fontSize: '0.95em', color: '#7a5c2c' }}>Daily checkup</div>
+          </div>
+        </div>
       </div>
       <h1>Dashboard</h1>
       <nav style={{ marginBottom: '1em' }}>

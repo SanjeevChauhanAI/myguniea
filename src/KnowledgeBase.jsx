@@ -43,9 +43,17 @@ export default function KnowledgeBase() {
 
   return (
     <div className="knowledge-base">
-      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '1em', justifyContent: 'center', marginBottom: '1.5em' }}>
-        <img src="/guinea1.jpeg" alt="Guinea pig reading" style={{ width: 160, borderRadius: 12 }} />
-        <img src="/guinea2.jpeg" alt="Guinea pig learning" style={{ width: 160, borderRadius: 12 }} />
+      <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '1.2em', marginBottom: '1.5em' }}>
+        <div style={{ display: 'flex', gap: '1em', alignItems: 'flex-end' }}>
+          <div style={{ textAlign: 'center' }}>
+            <img src="/guinea1.jpeg" alt="Guinea pig reading" style={{ width: 140, borderRadius: 12, boxShadow: '0 2px 8px #ccc' }} />
+            <div style={{ fontSize: '0.95em', color: '#7a5c2c' }}>Bookworm</div>
+          </div>
+          <div style={{ textAlign: 'center' }}>
+            <img src="/guinea2.jpeg" alt="Guinea pig learning" style={{ width: 180, borderRadius: 12, boxShadow: '0 2px 8px #ccc' }} />
+            <div style={{ fontSize: '0.95em', color: '#7a5c2c' }}>Always learning</div>
+          </div>
+        </div>
       </div>
       <h1>📚 Knowledge Base</h1>
       <nav style={{ marginBottom: '1em' }}>

@@ -39,9 +39,17 @@ export default function EnrichmentActivities() {
 
   return (
     <div className="enrichment-activities">
-      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '1em', justifyContent: 'center', marginBottom: '1.5em' }}>
-        <img src="/guinea1.jpeg" alt="Guinea pig playing" style={{ width: 160, borderRadius: 12 }} />
-        <img src="/guinea3.jpeg" alt="Guinea pig making faces" style={{ width: 160, borderRadius: 12 }} />
+      <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '1.2em', marginBottom: '1.5em' }}>
+        <div style={{ display: 'flex', gap: '1em', alignItems: 'flex-end' }}>
+          <div style={{ textAlign: 'center' }}>
+            <img src="/guinea1.jpeg" alt="Guinea pig playing" style={{ width: 140, borderRadius: 12, boxShadow: '0 2px 8px #ccc' }} />
+            <div style={{ fontSize: '0.95em', color: '#7a5c2c' }}>Playtime!</div>
+          </div>
+          <div style={{ textAlign: 'center' }}>
+            <img src="/guinea3.jpeg" alt="Guinea pig making faces" style={{ width: 180, borderRadius: 12, boxShadow: '0 2px 8px #ccc' }} />
+            <div style={{ fontSize: '0.95em', color: '#7a5c2c' }}>Silly faces</div>
+          </div>
+        </div>
       </div>
       <h1>Enrichment & Activities</h1>
       <nav style={{ marginBottom: '1em' }}>

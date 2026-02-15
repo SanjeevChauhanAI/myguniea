@@ -7,10 +7,21 @@ function GuineaPigInfo() {
       <header className="info-header">
         <h1>About Guinea Pigs</h1>
       </header>
-      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '1em', justifyContent: 'center', margin: '1.5em 0' }}>
-        <img src="/guinea1.jpeg" alt="Guinea pig info" style={{ width: 160, borderRadius: 12 }} />
-        <img src="/guinea2.jpeg" alt="Guinea pig cute" style={{ width: 160, borderRadius: 12 }} />
-        <img src="/guinea3.jpeg" alt="Guinea pig fun" style={{ width: 160, borderRadius: 12 }} />
+      <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '1.5em', margin: '1.5em 0' }}>
+        <div style={{ display: 'flex', gap: '1em', alignItems: 'flex-end' }}>
+          <div style={{ textAlign: 'center' }}>
+            <img src="/guinea1.jpeg" alt="Guinea pig info" style={{ width: 140, borderRadius: 12, boxShadow: '0 2px 8px #ccc' }} />
+            <div style={{ fontSize: '0.95em', color: '#7a5c2c' }}>Curious explorer</div>
+          </div>
+          <div style={{ textAlign: 'center' }}>
+            <img src="/guinea3.jpeg" alt="Guinea pig fun" style={{ width: 180, borderRadius: 12, boxShadow: '0 2px 8px #ccc' }} />
+            <div style={{ fontSize: '0.95em', color: '#7a5c2c' }}>Playful friend</div>
+          </div>
+        </div>
+        <div style={{ textAlign: 'center' }}>
+          <img src="/guinea2.jpeg" alt="Guinea pig cute" style={{ width: 160, borderRadius: 12, boxShadow: '0 2px 8px #ccc' }} />
+          <div style={{ fontSize: '0.95em', color: '#7a5c2c' }}>Adorable face</div>
+        </div>
       </div>
       <nav style={{ margin: '1em 0' }}>
         <Link to="/">&larr; Back to Home</Link>

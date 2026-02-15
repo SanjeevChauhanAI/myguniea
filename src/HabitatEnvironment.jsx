@@ -16,9 +16,17 @@ export default function HabitatEnvironment() {
 
   return (
     <div className="habitat-environment">
-      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '1em', justifyContent: 'center', marginBottom: '1.5em' }}>
-        <img src="/guinea6.jpeg" alt="Guinea pig in habitat" style={{ width: 160, borderRadius: 12 }} />
-        <img src="/guinea7.jpeg" alt="Guinea pig exploring" style={{ width: 160, borderRadius: 12 }} />
+      <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '1.2em', marginBottom: '1.5em' }}>
+        <div style={{ display: 'flex', gap: '1em', alignItems: 'flex-end' }}>
+          <div style={{ textAlign: 'center' }}>
+            <img src="/guinea6.jpeg" alt="Guinea pig in habitat" style={{ width: 140, borderRadius: 12, boxShadow: '0 2px 8px #ccc' }} />
+            <div style={{ fontSize: '0.95em', color: '#7a5c2c' }}>Cozy home</div>
+          </div>
+          <div style={{ textAlign: 'center' }}>
+            <img src="/guinea7.jpeg" alt="Guinea pig exploring" style={{ width: 180, borderRadius: 12, boxShadow: '0 2px 8px #ccc' }} />
+            <div style={{ fontSize: '0.95em', color: '#7a5c2c' }}>Explorer mode</div>
+          </div>
+        </div>
       </div>
       <h1>Habitat & Environment</h1>
       <nav style={{ marginBottom: '1em' }}>

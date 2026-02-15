@@ -39,10 +39,21 @@ export default function AIAssistant() {
 
   return (
     <div className="ai-assistant">
-      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '1em', justifyContent: 'center', marginBottom: '1.5em' }}>
-        <img src="/guinea1.jpeg" alt="Guinea pig AI" style={{ width: 120, borderRadius: 12 }} />
-        <img src="/guinea2.jpeg" alt="Guinea pig chat" style={{ width: 120, borderRadius: 12 }} />
-        <img src="/guinea3.jpeg" alt="Guinea pig help" style={{ width: 120, borderRadius: 12 }} />
+      <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '1.2em', marginBottom: '1.5em' }}>
+        <div style={{ display: 'flex', gap: '1em', alignItems: 'flex-end' }}>
+          <div style={{ textAlign: 'center' }}>
+            <img src="/guinea3.jpeg" alt="Guinea pig help" style={{ width: 120, borderRadius: 12, boxShadow: '0 2px 8px #ccc' }} />
+            <div style={{ fontSize: '0.95em', color: '#7a5c2c' }}>Here to help</div>
+          </div>
+          <div style={{ textAlign: 'center' }}>
+            <img src="/guinea2.jpeg" alt="Guinea pig chat" style={{ width: 140, borderRadius: 12, boxShadow: '0 2px 8px #ccc' }} />
+            <div style={{ fontSize: '0.95em', color: '#7a5c2c' }}>Let's chat</div>
+          </div>
+          <div style={{ textAlign: 'center' }}>
+            <img src="/guinea1.jpeg" alt="Guinea pig AI" style={{ width: 120, borderRadius: 12, boxShadow: '0 2px 8px #ccc' }} />
+            <div style={{ fontSize: '0.95em', color: '#7a5c2c' }}>Smart buddy</div>
+          </div>
+        </div>
       </div>
       <h1>AI Assistant</h1>
       <nav style={{ marginBottom: '1em' }}>
