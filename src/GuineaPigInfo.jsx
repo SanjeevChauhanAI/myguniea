@@ -4,25 +4,17 @@ import { Link } from 'react-router-dom';
 function GuineaPigInfo() {
   return (
     <div className="info-container">
+      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '2em', margin: '1em 0 1.5em 0', backgroundColor: '#fff', padding: '1.5em', borderRadius: '1.5em', boxShadow: '0 4px 16px rgba(255, 138, 101, 0.3)' }}>
+        <h1 style={{ fontSize: '2.5em', margin: 0, color: '#ff7043', textShadow: '2px 2px 4px rgba(0,0,0,0.1)' }}>🐹 My Guinea</h1>
+        <div style={{ display: 'flex', gap: '1em' }}>
+          <img src="/guinea1.jpeg" alt="Guinea pig info" style={{ width: 120, height: 120, borderRadius: '50%', objectFit: 'cover', boxShadow: '0 4px 12px #ff7043', border: '4px solid #ffccbc' }} />
+          <img src="/guinea3.jpeg" alt="Guinea pig fun" style={{ width: 120, height: 120, borderRadius: '50%', objectFit: 'cover', boxShadow: '0 4px 12px #ff7043', border: '4px solid #ffccbc' }} />
+          <img src="/guinea2.jpeg" alt="Guinea pig cute" style={{ width: 120, height: 120, borderRadius: '50%', objectFit: 'cover', boxShadow: '0 4px 12px #ff7043', border: '4px solid #ffccbc' }} />
+        </div>
+      </div>
       <header className="info-header">
         <h1>About Guinea Pigs</h1>
       </header>
-      <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '1.5em', margin: '1.5em 0' }}>
-        <div style={{ display: 'flex', gap: '1em', alignItems: 'flex-end' }}>
-          <div style={{ textAlign: 'center' }}>
-            <img src="/guinea1.jpeg" alt="Guinea pig info" style={{ width: 140, borderRadius: 12, boxShadow: '0 2px 8px #ccc' }} />
-            <div style={{ fontSize: '0.95em', color: '#7a5c2c' }}>Curious explorer</div>
-          </div>
-          <div style={{ textAlign: 'center' }}>
-            <img src="/guinea3.jpeg" alt="Guinea pig fun" style={{ width: 180, borderRadius: 12, boxShadow: '0 2px 8px #ccc' }} />
-            <div style={{ fontSize: '0.95em', color: '#7a5c2c' }}>Playful friend</div>
-          </div>
-        </div>
-        <div style={{ textAlign: 'center' }}>
-          <img src="/guinea2.jpeg" alt="Guinea pig cute" style={{ width: 160, borderRadius: 12, boxShadow: '0 2px 8px #ccc' }} />
-          <div style={{ fontSize: '0.95em', color: '#7a5c2c' }}>Adorable face</div>
-        </div>
-      </div>
       <nav style={{ margin: '1em 0' }}>
         <Link to="/">&larr; Back to Home</Link>
       </nav>

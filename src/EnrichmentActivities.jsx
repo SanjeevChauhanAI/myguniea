@@ -39,16 +39,11 @@ export default function EnrichmentActivities() {
 
   return (
     <div className="enrichment-activities">
-      <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '1.2em', marginBottom: '1.5em' }}>
-        <div style={{ display: 'flex', gap: '1em', alignItems: 'flex-end' }}>
-          <div style={{ textAlign: 'center' }}>
-            <img src="/guinea1.jpeg" alt="Guinea pig playing" style={{ width: 140, borderRadius: 12, boxShadow: '0 2px 8px #ccc' }} />
-            <div style={{ fontSize: '0.95em', color: '#7a5c2c' }}>Playtime!</div>
-          </div>
-          <div style={{ textAlign: 'center' }}>
-            <img src="/guinea3.jpeg" alt="Guinea pig making faces" style={{ width: 180, borderRadius: 12, boxShadow: '0 2px 8px #ccc' }} />
-            <div style={{ fontSize: '0.95em', color: '#7a5c2c' }}>Silly faces</div>
-          </div>
+      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '2em', margin: '1em 0 1.5em 0', backgroundColor: '#fff', padding: '1.5em', borderRadius: '1.5em', boxShadow: '0 4px 16px rgba(255, 138, 101, 0.3)' }}>
+        <h1 style={{ fontSize: '2.5em', margin: 0, color: '#ff7043', textShadow: '2px 2px 4px rgba(0,0,0,0.1)' }}>🐹 My Guinea</h1>
+        <div style={{ display: 'flex', gap: '1em' }}>
+          <img src="/guinea1.jpeg" alt="Guinea pig playing" style={{ width: 120, height: 120, borderRadius: '50%', objectFit: 'cover', boxShadow: '0 4px 12px #ff7043', border: '4px solid #ffccbc' }} />
+          <img src="/guinea3.jpeg" alt="Guinea pig fun" style={{ width: 120, height: 120, borderRadius: '50%', objectFit: 'cover', boxShadow: '0 4px 12px #ff7043', border: '4px solid #ffccbc' }} />
         </div>
       </div>
       <h1>Enrichment & Activities</h1>

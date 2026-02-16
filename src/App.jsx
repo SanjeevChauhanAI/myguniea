@@ -7,7 +7,15 @@ function App() {
   return (
     <div className="home-container">
       <header className="home-header">
-        <h1>Welcome to My Guinea Web App</h1>
+        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '2em', margin: '1em 0 1.5em 0', backgroundColor: '#fff', padding: '1.5em', borderRadius: '1.5em', boxShadow: '0 4px 16px rgba(255, 138, 101, 0.3)' }}>
+          <h1 style={{ fontSize: '3em', margin: 0, color: '#ff7043', textShadow: '2px 2px 4px rgba(0,0,0,0.1)' }}>🐹 My Guinea</h1>
+          <div style={{ display: 'flex', gap: '1em' }}>
+            <img src="/guinea1.jpeg" alt="Guinea pig" style={{ width: 120, height: 120, borderRadius: '50%', objectFit: 'cover', boxShadow: '0 4px 12px #ff7043', border: '4px solid #ffccbc' }} />
+            <img src="/guinea2.jpeg" alt="Guinea pig" style={{ width: 120, height: 120, borderRadius: '50%', objectFit: 'cover', boxShadow: '0 4px 12px #ff7043', border: '4px solid #ffccbc' }} />
+            <img src="/guinea3.jpeg" alt="Guinea pig" style={{ width: 120, height: 120, borderRadius: '50%', objectFit: 'cover', boxShadow: '0 4px 12px #ff7043', border: '4px solid #ffccbc' }} />
+          </div>
+        </div>
+        <h2 style={{ margin: '0.5em 0' }}>Welcome to My Guinea Web App</h2>
         <p>Your one-stop solution for all things Guinea!</p>
         <nav>
           <Link to="/guinea-pig-info">Guinea Pig Info</Link> |{' '}
@@ -28,11 +36,6 @@ function App() {
         </nav>
       </header>
       <main className="home-main">
-        <div style={{ display: 'flex', flexDirection: 'row', justifyContent: 'center', alignItems: 'flex-start', gap: '0.7em', margin: '1.2em 0 1.8em 0' }}>
-          <img src="/guinea1.jpeg" alt="Guinea pig eating" style={{ width: 90, height: 90, borderRadius: '50%', objectFit: 'cover', boxShadow: '0 2px 8px #ffe0b2' }} />
-          <img src="/guinea2.jpeg" alt="Guinea pig making a face" style={{ width: 90, height: 90, borderRadius: '50%', objectFit: 'cover', boxShadow: '0 2px 8px #ffe0b2' }} />
-          <img src="/guinea3.jpeg" alt="Guinea pigs playing" style={{ width: 90, height: 90, borderRadius: '50%', objectFit: 'cover', boxShadow: '0 2px 8px #ffe0b2' }} />
-        </div>
         <section>
           <h2>🤖 AI Assistant</h2>
           <p>
